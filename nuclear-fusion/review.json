@@ -1,0 +1,30 @@
+{
+  "reviewer": "independent",
+  "round": 2,
+  "htmlSha256": "c3b80a006b5673350001bff752f9410038bf811e1f310fa208676f3544fd2af9",
+  "modelSha256": "de9c7fdbaafe35b1bf8a1a5427f828f0b7307dc3876ac53c032bab4ef7566eee",
+  "shotSha256s": {
+    "step0-light.png": "36766c610bbd207d8b0f81f9cfeeca545298b4c30af907c503b4bc6d93ed06ff",
+    "step0-dark.png": "b2d14fa3e45ea1e651ea4fcc281ffdf930c6f656fe8e87f10ee5e650e9c2624d",
+    "mid-focus.png": "b3295286f19b7135799b28dfdfcfd77b51a767be548cdb3db8de206e0b3ee45c",
+    "final-step.png": "18d3591c5e644b1bbad2248074a17c24d3c5a3ee6af1dee5247f1d47b43523be"
+  },
+  "sceneId": "nuclear-fusion",
+  "conceptual": {
+    "status": "pass",
+    "summary": "All physics equations, Bosch-Hale D-T reactivity parameterization, unit conversions, simModel bounds/monotonicity, Step 0-5 progressive narrative, Step 5 numerical citations (35.2 MW / Q = 0.7x at 75 M°C, 5.3 T; 640.7 MW / Q = 12.8x / 72% alpha self-heating at 150 M°C, 10 T), and tryOut predicate/prompt/successText agree exactly with zero blockers.",
+    "blockers": [],
+    "nits": [
+      "Step 1 narration says 'heated past 150 million degrees Celsius' while sim.tempMK is set to 150 M°C (matching Step 0's 'at 150 million degrees Celsius').",
+      "At fixed fieldT, fusionMW peaks near 215-220 M°C and dips slightly (<1%) by 240 M°C; this is physically authentic for pressure-limited (fixed-beta) D-T fusion where <sigma*v>/T^2 peaks around T_eff ~ 14 keV, though learners dragging tempMK all the way to 240 M°C aren't told why output levels off."
+    ]
+  },
+  "visual": {
+    "status": "pass",
+    "summary": "All four screenshots demonstrate strong Engine A 3D matte-clay CAD fidelity, clean tokamak cutaway silhouette, zero clipping or overlapping callouts (max 2 per step), clear Dim & Illuminate focus on step 04, unobstructed challenge card placement on step 06, and crisp figure-ground legibility in both light and dark modes.",
+    "blockers": [],
+    "nits": [
+      "In final-step.png, the 'Fast-neutron heat flux' callout anchor sits near the lower-right plasma/first-wall edge rather than distinctly on the outer breeding blanket shell, though it remains visually legible with no overlap."
+    ]
+  }
+}

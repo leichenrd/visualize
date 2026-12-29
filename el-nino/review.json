@@ -1,0 +1,32 @@
+{
+  "reviewer": "independent",
+  "round": 1,
+  "htmlSha256": "ab6cc188311ad0065abcc9784814f9051433ad8404735d3b38f6dcac5db7bb74",
+  "modelSha256": "3340c64edf67e2330746ed91ebc56368e5cf7633e693727336869b194a7c7988",
+  "shotSha256s": {
+    "step0-light.png": "9dbb8829c3333e4c51323d9232a19f152e398ae7fca490b021e30b92eff5f6f0",
+    "step0-dark.png": "c37f0e49325e21d5d4b5fb287bfd8b6c185c7ebf1e9baa755a7feea4aa7a99d7",
+    "mid-focus.png": "c83fa8afa59dae14446125441d2c32628fd36ad3eeef7c465c19daff5eccab63",
+    "final-step.png": "9952c19c6e027d309f957ac50b34b4a7ae9f8466e5f7700253bcfb879b9abef6"
+  },
+  "sceneId": "el-nino",
+  "conceptual": {
+    "status": "pass",
+    "summary": "All calculations in el-nino/model.mjs, physical mechanisms in scene.mjs, telemetry formatting, narration numbers, progressive step flow (0->5), and tryOut verification match cleanly with zero NaN/Infinity or domain errors.",
+    "blockers": [],
+    "nits": [
+      "Step 5 tryOut: at default warmWaterVolPct=100%, tradeWindPct >= 130% passes (nino34AnomC=-0.8°C, upwellingPct=126%), matching the prompt; however, if a learner manually raised Basin heat content (warmWaterVolPct) to 125% before pushing Trade winds to 130%, nino34AnomC is -0.4°C and upwellingPct is 112%, requiring either clicking the La Niña preset or pushing Trade winds to 150%.",
+      "Step 4 title ('Rising storm clouds reverse the sky loop') slightly simplifies the two-cell split shown in scene.mjs and described in the narration ('split the upper winds', where the western branch reverses relative to the single normal Walker cell)."
+    ]
+  },
+  "visual": {
+    "status": "pass",
+    "summary": "Engine A 3D matte-clay CAD cutaway renders cleanly across light, dark, mid-focus, and final challenge views with crisp architectural contour edges, strong figure-ground contrast, max 2 non-overlapping callouts per step, and zero clipping of focal elements or overlays.",
+    "blockers": [],
+    "nits": [
+      "Top-left header subtitle truncates with an ellipsis ('Equatorial Pacific ocean-atmosphere coupling · 3D CAD S...') in all four views.",
+      "In mid-focus.png (step 04 Upwelling), the bottom edge of the tank's dark base rim sits slightly behind the top edge of the subtitle card, though all upwelling, thermocline, coastal geometry, and callouts remain completely unobstructed.",
+      "In final-step.png, the leader dots for 'Western warm pool' and 'Eastern cold tongue' sit on the stepped coastal landmass blocks rather than over the water layers."
+    ]
+  }
+}

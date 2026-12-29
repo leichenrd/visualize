@@ -1,0 +1,33 @@
+# Visualize — Cross-Platform Project & Output Ignore Rules
+
+# Manim & Python caches
+**/media/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Remotion / Three.js
+node_modules/
+**/out/
+**/frames/
+**/dist/
+
+# Rust / wgpu build outputs
+target/
+
+# Generated QA screenshots (HTML explainers can be rebuilt with `node <topic>/build.mjs`)
+**/shots/
+
+# Finished rendered videos (kept in Google Drive Visualize-outputs, not Git)
+*.mp4
+
+# Local machine-specific configuration (e.g., VISUALIZE_OUT_DIR)
+.env
+.env.local
+.env.*.local
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
